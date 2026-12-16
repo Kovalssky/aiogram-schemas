@@ -1,0 +1,2 @@
+class ButtonValidationError(ValueError):
+    pass
